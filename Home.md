@@ -1,0 +1,1 @@
+This repository contains the (Python) code for the machine learning algorithm used in the [silkc-platform](https://github.com/silkc/silkc-platform) repository for the recommendation of training to users based on their profile and career desires.
